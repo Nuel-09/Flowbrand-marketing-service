@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+*.tsbuildinfo
+
+# Environment (never commit secrets)
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Tests
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+!.vscode/extensions.json
+
+# Temp
+*.tmp
+.cache/
+
+# Local object storage (SEIL uploads)
+var/
+config.bat
